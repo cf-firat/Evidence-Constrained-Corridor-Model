@@ -1,0 +1,35 @@
+{
+  "all_v3_reconciled": true,
+  "all_v3_threshold_rows_reconciled": true,
+  "edge_and_monotonicity_checks": true,
+  "NTC_unique_dates_and_interval_crosscheck": true,
+  "energy_balance_and_capacity_constraints": true,
+  "grant_separation": true,
+  "window_days": 273,
+  "annual_scaling_not_observed": 1.336996336996337,
+  "sources_sha256": {
+    "ntc_2026_daily_JanSep.csv": "5eb6bd23e620d70cd2f772cc146996d64cd68b993ccfa40d891192201b9ac412",
+    "ntc_2026_TEIAS_intervals.csv": "5c1b45b1716d08dc2ca5cde349be1a41de9d6f3572beb7ded122f401ec9673ee",
+    "evidence_ledger.csv": "5c5ad5029cbcba3fefcd13ece223bb84186c8e0fc4e527b1e10fdd6a7e43c29e",
+    "v3_break_even_recomputed.csv": "7416bd3247ae6699a400ff68338d55bcfa09a4201c4cb55e93e279573ed03064"
+  },
+  "rows": {
+    "central": 12,
+    "symmetric_risk": 2592,
+    "policy": 40,
+    "assurance": 576,
+    "thresholds": 486,
+    "ntc_access": 162,
+    "resources": 108,
+    "grants": 13,
+    "equal_energy_service": 153
+  },
+  "limitations": [
+    "No actual dispatch or delivered energy measured",
+    "No empirical probability, country intent or project financing inference",
+    "No N-1 AC/DC or simultaneous transfer feasibility",
+    "Annual equivalent assumes repeat of the modelled 273-day window",
+    "PV/wind profiles synthetic, storage haircut only (no SOC/dispatch), all CAPEX cost-year unverified",
+    "No hydrogen in electricity comparison; standalone v3 H2 not evidence calibrated"
+  ]
+}
