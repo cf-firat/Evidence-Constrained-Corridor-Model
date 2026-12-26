@@ -1,0 +1,37 @@
+Standalone reproducibility verification — 26 December 2026
+Model: Evidence-Constrained Corridor Model v4.0
+Environment: Python 3.12.16, NumPy 2.3.5, Matplotlib 3.10.8
+Method: execute unmodified v4 source with bundled input snapshots, write results to a fresh external directory, compare to archived results.
+NTC preprocessing: original recompute_ntc.py executed in a temporary directory; regenerated daily CSV byte-identical to archived daily CSV. Window integral 1.2132 TWh, mean 185.164835 MW; directional publication arithmetic, not observed exports.
+Model assertions: passed (v3 reconciliation including thresholds, monotonicity/edge cases, window/interval checks, energy balance/capacity constraints, grant accounting).
+Fresh model rerun: all 19 archived outputs matched byte-for-byte (14 CSV, 1 JSON, 4 PNG). No numerical updates were made to the v4 model.
+Selected manuscript result cross-check (EUR/MWh; variable renewable profile):
+  Matched Türkiye-inclusive: 73.30
+  Matched GREGY: 96.53
+  Current publication envelope T1: 433.81
+  Planned increment T2: 116.24
+  Planned increment plus cost stress T2+: 127.11
+  Future assurance T3: 97.41
+  Future adverse T4: 195.54
+These agree with the current manuscript retrieved from Drive on 26 December 2026. This is computational reproducibility, not validation against actual corridor dispatch/finance data. No source reuse license was established by this check.
+
+Exact file comparisons:
+EXACT 00_NTC_window_validation.csv
+EXACT 01_v3_reconciliation.csv
+EXACT 02_matched_design_comparison.csv
+EXACT 03_symmetric_risk_matrix.csv
+EXACT 04_policy_scenarios.csv
+EXACT 05_symmetric_assurance_stress.csv
+EXACT 06_TR_break_even_thresholds.csv
+EXACT 07_TR_NTC_access_sensitivity.csv
+EXACT 08_resource_sizing_sensitivity.csv
+EXACT 09_grant_scope_sensitivity.csv
+EXACT 10_model_parameters.csv
+EXACT 11_evidence_ledger_snapshot.csv
+EXACT 12_delay_finance_independence.csv
+EXACT 13_validation_and_provenance.json
+EXACT 14_equal_energy_service_sensitivity.csv
+EXACT Fig1_NTC_envelopes.png
+EXACT Fig2_matched_design_LCOE.png
+EXACT Fig3_TR_policy_scenarios.png
+EXACT Fig4_TR_break_even.png
