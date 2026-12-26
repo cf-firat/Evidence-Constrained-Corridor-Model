@@ -1,1 +1,5 @@
-
+﻿border,classification,days,min_MW,max_MW,mean_MW,window_NTC_x_24h_TWh
+GR,A publication; arithmetic not simultaneous,273,0.0,150.0,61.72161172161172,0.4044
+BG,A publication; arithmetic not simultaneous,273,50.0,250.0,123.44322344322345,0.8088
+arithmetic sum,A publication; arithmetic not simultaneous,273,100.0,400.0,185.16483516483515,1.2132
+sum + planned 600 MW,C/D hypothetical arithmetic,273,700.0,1000.0,785.1648351648352,5.1444
