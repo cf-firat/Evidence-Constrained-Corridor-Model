@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+
+message: "If you use this software in your research, please cite it using the following metadata."
+
+title: "Evidence-Constrained Corridor Model"
+
+type: software
+
+authors:
+  - family-names: "Firat"
+    given-names: "Coskun"
+    affiliation: "Energy Institute, Istanbul Technical University, Türkiye"
+    orcid: "https://orcid.org/0000-0002-2853-8940"
+
+version: "1.0.2"
+
+doi: "10.5281/zenodo.25659059"
+
+repository-code: "https://github.com/cf-firat/Evidence-Constrained-Corridor-Model"
+
+url: "https://doi.org/10.5281/zenodo.25659059"
+
+abstract: >
+  The Evidence-Constrained Corridor Model is a quantitative
+  techno-economic and policy-screening framework for evaluating
+  alternative electricity transmission corridors in the Eastern
+  Mediterranean. It integrates physical transfer constraints,
+  renewable energy generation profiles, construction schedule
+  slippage, financing repricing, geopolitical exposure, and
+  institutional delivery retention within a common computational
+  framework. The model supports evidence-based assessment of
+  corridor competitiveness, institutional credibility, and the
+  conditions governing Türkiye's participation in regional
+  electricity corridors.
+
+keywords:
+  - Eastern Mediterranean
+  - Electricity corridors
+  - Cross-border interconnection
+  - Techno-economic analysis
+  - Energy policy
+  - Geopolitical risk
+  - Institutional credibility
+  - Energy security
+  - Levelized cost of electricity
+  - Net transfer capacity
+  - Türkiye
+  - Reproducible research
